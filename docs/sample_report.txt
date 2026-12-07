@@ -1,0 +1,17 @@
+DriftWatch: loan-default model, 45 days in production
+=====================================================
+
+Batches checked: 45 (latest: 2026-12-15, 500 rows)
+Overall status now: ALERT (2 problems need attention)
+
+What needs attention
+1. income: Values moved up: median 15,190 -> 19,943 (PSI 0.80, KS 0.30). First raised at batch 2026-11-24.
+   What to do: Check whether the data source changed (new form, new units, a new partner) or whether the customers really changed. If the change is real, retrain on recent data.
+2. performance: Accuracy on the latest labelled data is 65.5% vs 76.0% at approval (10.5 points lower, n=1500). First raised at batch 2026-12-09.
+   What to do: The model is less accurate on recent outcomes. Retrain on recent labelled data and review the decision threshold.
+
+Accuracy on labelled batches 2026-12-06 to 2026-12-08: 65.5% (at approval: 76.0%); AUC 0.729 (at approval: 0.789).
+
+Timeline of alerts
+- batch 2026-11-24: income alert raised
+- batch 2026-12-09: performance alert raised
