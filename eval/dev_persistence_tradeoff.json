@@ -1,0 +1,26 @@
+[
+ {
+  "persistence": 1,
+  "detection_rate": 1.0,
+  "median_delay": 0.0,
+  "p90_delay": 3,
+  "false_alarm_episodes": 6,
+  "controls_with_false_alarm": 3
+ },
+ {
+  "persistence": 2,
+  "detection_rate": 1.0,
+  "median_delay": 1.0,
+  "p90_delay": 7,
+  "false_alarm_episodes": 0,
+  "controls_with_false_alarm": 0
+ },
+ {
+  "persistence": 3,
+  "detection_rate": 1.0,
+  "median_delay": 2.0,
+  "p90_delay": 7,
+  "false_alarm_episodes": 0,
+  "controls_with_false_alarm": 0
+ }
+]

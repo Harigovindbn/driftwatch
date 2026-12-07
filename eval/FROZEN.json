@@ -1,0 +1,29 @@
+{
+ "frozen_at_utc": "2026-12-07T08:27:30Z",
+ "config": {
+  "psi_bins": 10,
+  "psi_warn": 0.1,
+  "psi_alert": 0.2,
+  "ks_alpha": 0.001,
+  "ks_min_stat": 0.1,
+  "chi2_alpha": 0.001,
+  "chi2_min_tvd": 0.06,
+  "missing_min_delta": 0.05,
+  "missing_alpha": 0.001,
+  "unseen_alert_share": 0.02,
+  "pred_psi_alert": 0.2,
+  "perf_window": 3,
+  "perf_min_drop": 0.04,
+  "perf_z": 3.0,
+  "persistence": 2
+ },
+ "config_sha256": "78ee5a268ff2f1046437716d6fbf92024063d9f91f4a63ae4a3ce6b3691d4a53",
+ "files": {
+  "driftwatch/stats.py": "6234fdc870935a4333ca677a8d824f3676c74d3a01b474337e7b4bf1ca0fb22c",
+  "driftwatch/monitor.py": "eb587079ce97a66c2bba2b0d54786627bcaf05e2e4580de3b16e7f85c755db2f",
+  "driftwatch/stream.py": "d731e2cd323b9f6a47753af1e9db5dcf409c18035692c4e5b6fc367fcea3af75",
+  "driftwatch/evaluate.py": "92b2fae795204db7c09d4b2ceaad1984f374cb1577f9e2832780b4c0be7ca96b",
+  "driftwatch/simulate.py": "96286406e1ceabf887dd4393a46e4a0a43f39d913daba1b53c8c807ae8aa293c",
+  "driftwatch/model.py": "3fff9b1fdb2818b594d1ffb5de7607aa24880fdc23323520e3fa9f4c16b6afcf"
+ }
+}
