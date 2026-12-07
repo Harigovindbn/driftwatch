@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftwatch"
+version = "0.1.0"
+description = "Monitor a deployed ML model: input drift (PSI, KS, chi-square), score drift and accuracy decay, with plain-language reports and an HTML dashboard."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Harigovind B Nair"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "pandas>=1.5"]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+test = ["pytest>=7", "scipy"]
+
+[project.scripts]
+driftwatch = "driftwatch.__main__:main"
+
+[tool.setuptools]
+packages = ["driftwatch"]
